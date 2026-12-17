@@ -6,7 +6,7 @@ import requests
 from playwright.sync_api import sync_playwright
 
 ARTIKLI = {
-    "Attack Shark X68": {"cijena": 129.99, "moj_id": "81760224"},    # Upiši svoju cijenu u KM i ID svog oglasa iz linka
+    "Attack Shark X68": {"cijena": 69.99, "moj_id": "81760224"},    # Upiši svoju cijenu u KM i ID svog oglasa iz linka
     "Attack Shark X11": {"cijena": 67.50, "moj_id": "82150755"},     # Upiši svoju cijenu u KM i ID svog oglasa iz linka
     "Logitech G502 Hero": {"cijena": 74.99, "moj_id": "82100310"},   # Upiši svoju cijenu u KM i ID svog oglasa iz linka
 }
