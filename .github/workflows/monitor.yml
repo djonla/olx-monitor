@@ -1,8 +1,6 @@
 name: OLX Monitor
 
 on:
-  schedule:
-    - cron: '25 * * * *'
   workflow_dispatch:
 
 jobs:
