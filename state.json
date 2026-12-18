@@ -1,9 +1,16 @@
 {
-  "last_status_ts": 1797633073.8549156,
+  "last_status_ts": 1797637555.4085584,
   "jeftiniji": {
     "81760224": {},
-    "82150755": {},
-    "82100310": {},
+    "82150755": {
+      "https://olx.ba/artikal/attack-shark-x11-wireless-gaming-mis-73880106": 50.0,
+      "https://olx.ba/artikal/attack-shark-x11-gamer-ski-mis-65770376": 50.0,
+      "https://olx.ba/artikal/gaming-mis-attack-shark-x11-se-rgb-26000-dpi-bezicni-74886241": 59.0
+    },
+    "82100310": {
+      "https://olx.ba/artikal/logitech-g502-hero-kuciste-78202013": 40.0,
+      "https://olx.ba/artikal/gaming-mis-logitech-g502-hero-81826179": 60.0
+    },
     "82229773": {}
   }
 }
