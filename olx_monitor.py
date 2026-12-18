@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 
 ARTIKLI = {
     "Attack Shark X68": {"cijena": 69.99, "moj_id": "81760224"},
-    "Attack Shark X11": {"cijena": 59.99 "moj_id": "82150755"},
+    "Attack Shark X11": {"cijena": 59.99, "moj_id": "82150755"},
     "Logitech G502 Hero": {"cijena": 69.99, "moj_id": "82100310"},
     "Logitech G Pro 2 Lightspeed": {"cijena": 189.99, "moj_id": "82229773"},
 }
